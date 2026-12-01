@@ -1,0 +1,20 @@
+{
+  "name": "oauthlib",
+  "package": "oauthlib",
+  "version": "1.0.0",
+  "title": "مكتبة oauthlib — بروتوكول OAuth للغة APL",
+  "description": "بروتوكول OAuth. كلمات عربية للغة APL تلف حزمة oauthlib.",
+  "entry": "oauthlib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "oauthlib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "oauthlib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-oauthlib"
+}
