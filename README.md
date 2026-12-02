@@ -24,7 +24,7 @@ pip install oauthlib
 
 ## الكلمات اللي بتضيفها
 
-**439 عنصراً عربياً** (الدوال: 384، الثوابت: 55).
+**428 عنصراً عربياً** (الدوال: 378، الثوابت: 50).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -231,9 +231,6 @@ pip install oauthlib
 | `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_أساس_جرانت_نوع_أساس_ريجيستير_كود_موديفير` | `oauthlib.oauth2.rfc6749.grant_types.base.GrantTypeBase.register_code_modifier` | دالة |
 | `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_أساس_جرانت_نوع_أساس_فاليدات_جرانت_نوع` | `oauthlib.oauth2.rfc6749.grant_types.base.GrantTypeBase.validate_grant_type` | دالة |
 | `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_أساس_جرانت_نوع_أساس_فاليدات_سكوبيس` | `oauthlib.oauth2.rfc6749.grant_types.base.GrantTypeBase.validate_scopes` | دالة |
-| `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_أساس_جرانت_نوع_أساس_فاليدات_كلينت_اوثينتيكاتيون` | `oauthlib.oauth2.rfc6749.grant_types.base.GrantTypeBase.validate_client_authentication` | دالة |
-| `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_أساس_جرانت_نوع_أساس_فاليدات_كلينت_بوبليك` | `oauthlib.oauth2.rfc6749.grant_types.base.GrantTypeBase.validate_client_public` | دالة |
-| `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_أساس_جرانت_نوع_أساس_فاليدات_كلينت_كونفيدينتيال` | `oauthlib.oauth2.rfc6749.grant_types.base.GrantTypeBase.validate_client_confidential` | دالة |
 | `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_أساس_فاليداتورس_كونتينير` | `oauthlib.oauth2.rfc6749.grant_types.base.ValidatorsContainer` | دالة |
 | `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_اوثوريزاتيون_كود_اوثوريزاتيون_كود_جرانت` | `oauthlib.oauth2.rfc6749.grant_types.authorization_code.AuthorizationCodeGrant` | دالة |
 | `اوث_ليب_وث_2_رفك_6749_جرانت_أنواع_اوثوريزاتيون_كود_اوثوريزاتيون_كود_جرانت_إنشاء_اوثوريزاتيون_ريسبونس` | `oauthlib.oauth2.rfc6749.grant_types.authorization_code.AuthorizationCodeGrant.create_authorization_response` | دالة |
@@ -392,10 +389,7 @@ pip install oauthlib
 | `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_إنشاء_اوثوريزاتيون_ريسبونس` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.create_authorization_response` | دالة |
 | `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_إنشاء_توكين_ريسبونس` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.create_token_response` | دالة |
 | `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_فاليدات_توكين_ريكويست` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.validate_token_request` | دالة |
-| `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_فاليدات_ديفيك_اوثوريزاتيون_ريكويست` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.validate_device_authorization_request` | دالة |
-| `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_فاليدات_ديفيك_كود` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.validate_device_code` | دالة |
 | `اوث_ليب_وث_2_رفك_8628_ريكويست_فاليداتور_ريكويست_فاليداتور` | `oauthlib.oauth2.rfc8628.request_validator.RequestValidator` | دالة |
-| `اوث_ليب_وث_2_رفك_8628_ريكويست_فاليداتور_ريكويست_فاليداتور_فاليدات_ديفيك_كود` | `oauthlib.oauth2.rfc8628.request_validator.RequestValidator.validate_device_code` | دالة |
 | `اوث_ليب_وث_2_رفك_8628_ريكويست_فاليداتور_ريكويست_فاليداتور_كلينت_اوثينتيكاتيون_ريكويريد` | `oauthlib.oauth2.rfc8628.request_validator.RequestValidator.client_authentication_required` | دالة |
 | `اوث_ليب_وث_2_رفك_8628_كلينتس_ديفيك_ديفيك_كلينت` | `oauthlib.oauth2.rfc8628.clients.device.DeviceClient` | دالة |
 | `اوث_ليب_وث_2_رفك_8628_كلينتس_ديفيك_ديفيك_كلينت_بريبار_ريكويست_بودي` | `oauthlib.oauth2.rfc8628.clients.device.DeviceClient.prepare_request_body` | دالة |
@@ -458,11 +452,6 @@ pip install oauthlib
 | `اوث_ليب_وث_2_رفك_6749_كلينتس_أساس_BODY` | `oauthlib.oauth2.rfc6749.clients.base.BODY` | ثابت |
 | `اوث_ليب_وث_2_رفك_6749_كلينتس_أساس_URI_QUERY` | `oauthlib.oauth2.rfc6749.clients.base.URI_QUERY` | ثابت |
 | `اوث_ليب_وث_2_رفك_6749_كلينتس_أساس_ونيكود_ASCII_تشاراكتير_SET` | `oauthlib.oauth2.rfc6749.clients.base.UNICODE_ASCII_CHARACTER_SET` | ثابت |
-| `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_ديفيك_CODE_SLOW_DOWN` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.DEVICE_CODE_SLOW_DOWN` | ثابت |
-| `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_ديفيك_CODE_اوثوريزيد` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.DEVICE_CODE_AUTHORIZED` | ثابت |
-| `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_ديفيك_CODE_بيندينج` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.DEVICE_CODE_PENDING` | ثابت |
-| `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_ديفيك_CODE_دينيد` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.DEVICE_CODE_DENIED` | ثابت |
-| `اوث_ليب_وث_2_رفك_8628_جرانت_أنواع_ديفيك_كود_ديفيك_كود_جرانت_ديفيك_CODE_منتهي` | `oauthlib.oauth2.rfc8628.grant_types.device_code.DeviceCodeGrant.DEVICE_CODE_EXPIRED` | ثابت |
 | `اوث_ليب_وري_فاليدات_ALPHA` | `oauthlib.uri_validate.ALPHA` | ثابت |
 | `اوث_ليب_وري_فاليدات_DIGIT` | `oauthlib.uri_validate.DIGIT` | ثابت |
 | `اوث_ليب_وري_فاليدات_URI` | `oauthlib.uri_validate.URI` | ثابت |
